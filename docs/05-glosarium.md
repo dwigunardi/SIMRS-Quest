@@ -9,6 +9,9 @@
 
 | Istilah UI | Di kode | Arti |
 |---|---|---|
+| Cerita | `story` | Dunia tempat pelajar memerankan programmer baru, mis. SIMRS Quest. Dipilih sekali untuk semua jalur, bisa diganti. Status: tersedia atau "Segera". |
+| Babak | — | Satu jalur yang dilihat dari dalam cerita (mis. babak 1 SIMRS Quest = jalur SQL). Istilah UI saja; di kode tetap `track`. |
+| Slot | `slot` | Posisi misi di kurikulum jalur. Varian misi dari cerita berbeda bisa berbagi slot; progres dan XP dihitung per slot. |
 | Jalur | `track` | Satu kursus utuh, mis. SQL atau JavaScript & TypeScript. Status: tersedia atau "Segera". |
 | Tier | `tier` | Bab di dalam jalur, berisi beberapa misi dan diakhiri Boss. Jalur SQL punya 10 tier. |
 | Misi | `mission` | Satu latihan. ID-nya stabil dan tidak boleh diubah (mis. `t1-select`). |
@@ -60,6 +63,8 @@
 | Streak | `streak` | Hari aktif berturut-turut (tanggal lokal). |
 | Lencana | `achievement` | Pencapaian yang dihitung dari data yang sudah ada. v1: 23 lencana dalam 6 kategori. |
 | Lanjutkan | `resume` | Misi berikutnya yang disarankan. |
+| Layar Lanjutkan | — | Layar utama pelajar yang kembali: kartu besar "Lanjutkan misi" dan pintu ke mode lain. |
+| Peta cerita | — | Denah tempat kerja di sebuah cerita; setiap tier adalah titik. Dibuka dengan pembuka sinematik pada kunjungan pertama. |
 
 ## Platform dan arsitektur (v2)
 

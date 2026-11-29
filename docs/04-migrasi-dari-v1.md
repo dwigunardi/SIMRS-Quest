@@ -94,7 +94,7 @@ Agar generik, paket ini bekerja dengan antarmuka yang diberikan oleh jalur:
 
 | Berkas v1 | Catatan porting |
 |---|---|
-| `types.ts`, bagian umum | Track, Tier, Mission dasar, Article. |
+| `types.ts`, bagian umum | Track, Tier, Mission dasar, Article. Baru di v2: Story dan MissionSlot ([09](09-cerita-dan-pengalaman.md#model-data-cerita-dan-slot)). 72 misi v1 masuk cerita `simrs` dengan `slotId` = ID misi. |
 | `quiz.ts` (10) | Penilaian kuis Kartu Konsep, berlaku untuk semua jalur. |
 | `materiSearch.ts` (73) | Pencarian artikel, generik. |
 

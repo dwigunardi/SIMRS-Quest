@@ -10,7 +10,7 @@
   di browser dengan umpan balik yang mendidik dan gamifikasi. Login opsional; akun hanya untuk menyinkronkan progres.
 - **Pengembang:** satu orang (pemilik), paling kuat di TypeScript.
 - **Asal:** v1 "SIMRS Quest" (SPA Vite, repo terpisah, dibekukan) menjadi sumber kode yang dipindahkan.
-- **Baca lebih dulu:** `docs/README.md` (konteks cepat, keputusan inti, pertanyaan terbuka), lalu dokumen 01–08 sesuai
+- **Baca lebih dulu:** `docs/README.md` (konteks cepat, keputusan inti, pertanyaan terbuka), lalu dokumen 01–09 sesuai
   urutan di sana. Istilah domain ada di `docs/05-glosarium.md`.
 
 ## Stack (rincian dan alasan di `docs/02-keputusan-tech-stack.md`)
