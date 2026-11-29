@@ -140,7 +140,7 @@ Fable menulis setiap kartu dengan bentuk ini:
 ## Brief perencana
 
 ```
-Kamu perencana fase <n> (<nama>) untuk repo ini. Baca docs/README.md, lalu dokumen 01–08, dan AGENTS.md.
+Kamu perencana fase <n> (<nama>) untuk repo ini. Baca docs/README.md, lalu dokumen 01–09, dan AGENTS.md.
 Tulis docs/plans/fase-<n>-<nama>.md:
 - tujuan fase dan kriteria "Fase selesai bila" dari docs/04 (salin, jangan diubah);
 - kartu tugas sesuai templat di docs/08#templat-kartu-tugas, dengan id F<n>-01, F<n>-02, …;

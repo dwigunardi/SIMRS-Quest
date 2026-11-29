@@ -46,8 +46,16 @@ langsung yang dinilai otomatis dengan penjelasan kenapa jawabannya salah. v1 mem
    berlaku di v1.)
 5. **Aksesibel.** Kontras WCAG AA di tema terang dan gelap, bisa dipakai dengan keyboard, menghormati
    `prefers-reduced-motion`.
-6. **Cepat.** Halaman konten ringan. Mesin dan editor yang berat hanya dimuat di halaman latihan.
+6. **Cepat.** Halaman konten (artikel materi, landing jalur) ringan. Mesin dan editor yang berat hanya dimuat di halaman
+   latihan. Landing utama dan layar pilih cerita boleh memuat aset berat demi rasa game, asalkan dimuat bertahap dan
+   tidak menahan pengunjung ([09](09-cerita-dan-pengalaman.md#performa)).
 7. **Data pribadi seminimal mungkin.** Hanya yang dibutuhkan untuk akun dan progres. Mematuhi UU PDP.
+
+## Cerita
+
+Benang merah v2 adalah **cerita**: pelajar memerankan programmer baru di sebuah tempat kerja fiktif, dan setiap jalur
+menjadi satu babak di cerita itu. "SIMRS Quest" adalah cerita pertama. Konsep, end game, model data, alur layar, dan
+arah visual ada di [09-cerita-dan-pengalaman.md](09-cerita-dan-pengalaman.md).
 
 ## Jalur
 
@@ -115,7 +123,6 @@ Hal yang membuat proyek gagal walau secara teknis berjalan:
 
 ## Pertanyaan terbuka
 
-1. Nama produk dan tema kasus: tetap "SIMRS Quest" dengan rumah sakit sebagai benang merah, atau nama/tema umum?
-   Catatan dari diskusi sebelumnya: pemilik juga menyukai tampilan "general" ala coddy.tech; belum jelas apakah itu soal
-   tampilan saja atau juga isi.
+1. Nama platform. Tema sudah diputuskan: platform umum dengan cerita sebagai benang merah, "SIMRS Quest" menjadi cerita
+   pertama. Nama ditentukan setelah arah visual ada ([09](09-cerita-dan-pengalaman.md#nama-platform)).
 2. Setuju dengan isi rilis pertama di atas?

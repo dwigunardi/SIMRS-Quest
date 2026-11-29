@@ -55,7 +55,7 @@ Prinsip folder:
 ├─ apps/
 │  └─ web/                  Next.js: UI + backend ringan (satu-satunya app di fase A)
 ├─ packages/
-│  ├─ track-model/          Type dasar konten untuk semua jalur: Track, Tier, Mission, Article, aturan ID
+│  ├─ track-model/          Type dasar konten untuk semua jalur: Track, Tier, Mission, Article, Story, MissionSlot, aturan ID
 │  ├─ curriculum-sql/       Konten jalur SQL: tier, misi, materi, seed database (data murni + tes verifikasi)
 │  ├─ sql-engine/           sql.js: loader, Web Worker, protokol pesan, penjaga batas waktu/baris, data besar
 │  ├─ sql-tools/            Analisis SQL untuk editor & visualisasi: autocomplete, highlight, urutan eksekusi, query plan
@@ -451,7 +451,10 @@ URL tanpa hash, sehingga setiap halaman punya alamat sendiri yang bisa diindeks.
 
 | URL | Halaman | Cara render | Diindeks |
 |---|---|---|---|
-| `/` | Beranda | Statis; bagian personal (Lanjutkan, Hari ini) di client | Ya |
+| `/` | Landing = pilih cerita ([09](09-cerita-dan-pengalaman.md#alur-pengalaman)). Pengunjung yang kembali diarahkan ke Layar Lanjutkan di client | Statis; poster dulu, aset berat dimuat bertahap | Ya |
+| `/cerita/[story]` | Landing cerita | Statis | Ya |
+| `/cerita/[story]/peta` | Peta cerita (pembuka sinematik, titik tier) | Kerangka server + isi client | Tidak |
+| `/lanjutkan` | Layar Lanjutkan | Client | Tidak |
 | `/jalur` | Katalog jalur | Statis | Ya |
 | `/jalur/[track]` | Landing jalur | Statis (`generateStaticParams`) | Ya |
 | `/jalur/[track]/materi/[slug]` | Artikel materi | Statis | **Ya (target SEO utama)** |

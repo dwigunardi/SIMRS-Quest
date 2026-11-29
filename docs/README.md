@@ -26,6 +26,9 @@
   - Semua jalur memakai satu bentuk `Result` + `ErrorCode`, tanpa library fetch, form, atau toast.
 
   Lihat [06-alur-data.md](06-alur-data.md).
+- **Cerita:** platform umum dengan cerita sebagai benang merah. Pelajar memerankan programmer baru, setiap jalur menjadi
+  babak, dan "SIMRS Quest" adalah cerita pertama. Gaya UI seperti game. Lihat
+  [09-cerita-dan-pengalaman.md](09-cerita-dan-pengalaman.md).
 - **Bisa dibawa dari v1:** ±25–30 ribu dari ±61 ribu baris (kurikulum, penilai, mesin SQL, logika progres, palet
   tema). Lihat [04-migrasi-dari-v1.md](04-migrasi-dari-v1.md).
 
@@ -41,6 +44,7 @@
 | 6 | [06-alur-data.md](06-alur-data.md) | Alur data end-to-end: fetch, payload, Server Action, status menunggu, error, store dan penyimpanan progres, protokol sinkron, worker | Draf |
 | 7 | [07-instalasi-dan-setup.md](07-instalasi-dan-setup.md) | Prasyarat, langkah setup fase 0, boilerplate, daftar paket per workspace dan statusnya | Draf |
 | 8 | [08-alur-kerja-agen.md](08-alur-kerja-agen.md) | Alur kerja multi-agen: peran dan model, pembagian area, siklus fase, templat kartu dan brief, gerbang mutu, cara memulai | Draf |
+| 9 | [09-cerita-dan-pengalaman.md](09-cerita-dan-pengalaman.md) | Konsep cerita dan end game, model cerita dan slot, alur layar landing → peta cerita → misi, arah visual bergaya game, aset, performa | Draf |
 | — | [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md) | **Templat** aturan agen AI untuk root repo v2 (disalin saat repo dibuat; isi keduanya sama kecuali bagian khusus Claude Code) | Draf |
 
 ## Keputusan inti (ringkas)
@@ -68,8 +72,8 @@
 
 Daftar ini dikumpulkan dari semua dokumen. Saat terjawab, pindahkan jawabannya ke dokumen terkait dan hapus dari sini.
 
-1. **Nama produk dan tema kasus.** Tetap "SIMRS Quest" dengan rumah sakit sebagai benang merah semua jalur, atau
-   nama/tema yang lebih umum? Memengaruhi domain, branding, dan isi jalur baru. ([01](01-visi-dan-cakupan.md))
+1. **Nama platform.** Tema sudah diputuskan (platform umum, "SIMRS Quest" = cerita pertama). Nama ditentukan setelah
+   mockup arah visual ada. ([09](09-cerita-dan-pengalaman.md#nama-platform))
 2. **Isi rilis pertama.** Usulan: jalur SQL setara v1 + akun opsional + sinkron + impor progres v1; jalur baru setelah
    itu. Setuju? ([01](01-visi-dan-cakupan.md#cakupan-rilis-pertama-usulan))
 3. **Apakah v1 sudah di-deploy dan di domain apa?** Menentukan cara memindahkan progres pengguna lama.
